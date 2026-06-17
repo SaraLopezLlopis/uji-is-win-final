@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UJI Is Win</string>
+    <string name="main_play">Play</string>
+    <string name="main_design">Design</string>
+    <string name="play_no_levels">No levels available</string>
+    <string name="play_level_completed">Level completed! Tap to continue</string>
+    <string name="play_all_completed">All levels completed! Tap to restart</string>
+    <string name="dialog_dimensions_title">Level dimensions</string>
+    <string name="dialog_dimensions_hint">Rows: 4-20, Columns: 7-30</string>
+    <string name="dialog_rows_hint">Rows</string>
+    <string name="dialog_cols_hint">Columns</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>
